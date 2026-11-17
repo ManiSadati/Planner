@@ -1,0 +1,154 @@
+[WARN]  Output dir is not writable: 
+[WARN]  Get file  permission error, skip owner check
+=================================================================
+                   >>>>>   MindStudio   <<<<<
+    THE END-TO-END TOOLCHAIN TO UNLEASH HUAWEI ASCEND COMPUTE
+=================================================================
+
+Collecting cases into /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-181555-455727
+[WARN]  Currently, the root permission is used, which is unrecommended. Please ensure the security of the execution environment and programs.
+[INFO]  Op profiling analysis start.
+[INFO]  Running device task: DeviceProf
+Running 4 testcase(s) with 2 worker(s), 3600s timeout, logical NPU 0
+PASSED    q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_gqa[ABAB-2-8-1-128-4096-8192-128-dtype1]
+PASSED    q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_gqa[ABAB-2-16-4-128-1024-0-32-dtype0]
+PASSED    q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_gqa[AABB-2-8-1-128-4096-8192-128-dtype1]
+PASSED    q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_gqa[AABB-2-16-4-128-1024-0-32-dtype0]
+testcase_name                                                        | shape                        | status | reason
+---------------------------------------------------------------------+------------------------------+--------+-------
+q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_… | ABAB-2-16-4-128-1024-0-32-d… | passed |       
+q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_… | ABAB-2-8-1-128-4096-8192-12… | passed |       
+q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_… | AABB-2-16-4-128-1024-0-32-d… | passed |       
+q2::tests/mojo_opset/test_paged_prefill_gqa.py::test_paged_prefill_… | AABB-2-8-1-128-4096-8192-12… | passed |       
+
+CSV:  /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-181555-455727/results.csv
+JSON: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-181555-455727/results.json
+Failures: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-181555-455727/failures.log
+[INFO]  Profiling running finished. All task success.
+[INFO]  Start analyze kernel on device: device0, kernel: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0, name is: 0
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0
+	Op Type: vector
+	Task Duration(us): 1.848000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2309233
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0, name is: 1
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0
+	Op Type: vector
+	Task Duration(us): 1.891000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2309232
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0, name is: 2
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0
+	Op Type: vector
+	Task Duration(us): 2.051000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2311952
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0, name is: 3
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Cast_39a266ce9a8d7d9ead33f6686e936b72_high_performance_0
+	Op Type: vector
+	Task Duration(us): 1.882000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2312024
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 0
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 150.707993
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2306738
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Profiling results saved in //OPPROF_20261112181555_WLWKKENSBKANTRZJ
+[INFO]  Profiling data parse finished.
+[INFO]  Op profiling finish. Welcome to next use.

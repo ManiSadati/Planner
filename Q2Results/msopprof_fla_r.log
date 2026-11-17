@@ -1,0 +1,567 @@
+=================================================================
+                   >>>>>   MindStudio   <<<<<
+    THE END-TO-END TOOLCHAIN TO UNLEASH HUAWEI ASCEND COMPUTE
+=================================================================
+
+[WARN]  Currently, the root permission is used, which is unrecommended. Please ensure the security of the execution environment and programs.
+[INFO]  Op profiling analysis start.
+[INFO]  Running device task: DeviceProf
+Collecting cases into /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-203409-946628
+Running 20 testcase(s) with 4 worker(s), 3600s timeout, logical NPU 0
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-T1024-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B4-T1024-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-T8192-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B16-T1024-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B4-T8192-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B16-T8192-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-T131072-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B1-T1024-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-T16384-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B4-T1024-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B16-T1024-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B1-T8192-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B4-T8192-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B4-T131072-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B16-T8192-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B16-T131072-H8-HV8-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B1-T16384-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B1-T131072-H32-HV32-K128-V128-BT64-torch.bfloat16]
+FAILED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B4-T131072-H32-HV32-K128-V128-BT64-torch.bfloat16]
+PASSED    q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cross_platform_acc[B16-T131072-H8-HV8-K128-V128-BT64-torch.bfloat16]
+testcase_name                                                        | shape                        | status | reason                                                                  
+---------------------------------------------------------------------+------------------------------+--------+-------------------------------------------------------------------------
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-… | B1-T1024-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B4-… | B4-T1024-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B16… | B16-T1024-H32-HV32-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-… | B1-T8192-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B4-… | B4-T8192-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B16… | B16-T8192-H32-HV32-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-… | B1-T131072-H32-HV32-K128-V1… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B4-… | B4-T131072-H32-HV32-K128-V1… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B16… | B16-T131072-H8-HV8-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd[B1-… | B1-T16384-H32-HV32-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B1-T1024-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B4-T1024-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B16-T1024-H32-HV32-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B1-T8192-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B4-T8192-H32-HV32-K128-V128… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B16-T8192-H32-HV32-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B1-T131072-H32-HV32-K128-V1… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B4-T131072-H32-HV32-K128-V1… | failed | /home/c50066216/Q2TritonKernel-main/tests/fla/precision_calcu.py:29: Ou…
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B16-T131072-H8-HV8-K128-V12… | passed |                                                                         
+q2::tests/fla/test_recompute_w_u_fwd.py::test_recompute_w_u_fwd_cro… | B1-T16384-H32-HV32-K128-V12… | passed |                                                                         
+
+CSV:  /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-203409-946628/results.csv
+JSON: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-203409-946628/results.json
+Failures: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-203409-946628/failures.log
+[WARN]  Child process exited with return value 1
+[ERROR] Get profiling data failed.
+[WARN]  Profiling running finished. May cause generating performance files to fail.
+[WARN]  Running task failed, data parsing start
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 0
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 149.970001
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 241760
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 1
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 735.273010
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 242620
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 10
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 933.740051
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 254321
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 11
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 64.172997
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 254467
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 12
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 239.332001
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 257147
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 13
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 933.466980
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 257810
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 14
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 472.326996
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 259561
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 15
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 1862.407959
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 261224
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 16
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 7421.093750
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 262627
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 17
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 7422.621094
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 264765
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 18
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 29660.824219
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 267845
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 19
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 29661.732422
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 270477
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 2
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 239.460999
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 242619
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 20
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 933.544006
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 270584
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 3
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 63.889000
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 242618
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 4
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 934.286987
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 242621
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 5
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 1862.084961
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 247541
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 6
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 7424.375977
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 247885
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 7
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 7419.126953
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 248385
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 8
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 29675.933594
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 249356
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 9
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 29670.589844
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 251246
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Profiling results saved in /home/c50066216/OPPROF_20261116203409_LEFSUDSKPUAAOAYG
+[INFO]  Profiling data parse finished.
+[INFO]  Op profiling finish. Welcome to next use.

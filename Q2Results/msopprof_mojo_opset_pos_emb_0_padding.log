@@ -1,0 +1,3969 @@
+[WARN]  Output dir is not writable: 
+[WARN]  Get file  permission error, skip owner check
+=================================================================
+                   >>>>>   MindStudio   <<<<<
+    THE END-TO-END TOOLCHAIN TO UNLEASH HUAWEI ASCEND COMPUTE
+=================================================================
+
+Collecting cases into /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-213409-785840
+[WARN]  Currently, the root permission is used, which is unrecommended. Please ensure the security of the execution environment and programs.
+[INFO]  Op profiling analysis start.
+[INFO]  Running device task: DeviceProf
+Running 150 testcase(s) with 2 worker(s), 3600s timeout, logical NPU 0
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-32-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-32-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-32-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-32-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-32-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-32-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-8-2-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-8-2-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-8-2-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-8-2-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-8-2-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-8-2-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-16-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-16-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-16-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-16-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-16-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-16-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-4-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-4-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-4-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-4-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-4-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-1.0-64-4-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-32-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-32-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-32-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-32-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-32-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-32-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-8-2-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-8-2-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-8-2-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-8-2-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-8-2-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-8-2-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-16-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-16-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-16-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-16-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-16-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-16-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-4-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-4-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-4-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-4-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-4-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-96-0.3333333333333333-64-4-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-32-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-32-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-32-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-32-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-32-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-32-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-8-2-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-8-2-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-8-2-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-8-2-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-8-2-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-8-2-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-16-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-16-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-16-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-16-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-16-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-16-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-4-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-4-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-4-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-4-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-4-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-1.0-64-4-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-32-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-32-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-32-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-32-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-32-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-8-2-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-8-2-124-6]
+FAILED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-8-2-555-1]
+FAILED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-32-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-8-2-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-8-2-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-8-2-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-16-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-16-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-16-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-16-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-16-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-16-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-4-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-4-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-4-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-4-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-4-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-88-1.0-64-4-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-32-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-32-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-32-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-32-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-32-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-32-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-8-2-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-8-2-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-8-2-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-8-2-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-8-2-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-8-2-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-16-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-16-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-16-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-16-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-16-8-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-16-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-8-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-8-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-8-555-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-8-2048-1]
+FAILED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-8-2048-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-4-124-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-4-124-6]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-4-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-4-555-6]
+FAILED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-8-555-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-4-2048-1]
+PASSED    q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_prefill-128-0.375-64-4-2048-6]
+testcase_name                                                        | shape                        | status | reason                                                                  
+---------------------------------------------------------------------+------------------------------+--------+-------------------------------------------------------------------------
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-96-0… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | failed | /home/c50066216/Q2TritonKernel-main/tests/mojo_opset/test_pos_emb.py:39…
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | failed | /home/c50066216/Q2TritonKernel-main/tests/mojo_opset/test_pos_emb.py:39…
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-88-1… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | failed | /home/c50066216/Q2TritonKernel-main/tests/mojo_opset/test_pos_emb.py:39…
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | failed | /home/c50066216/Q2TritonKernel-main/tests/mojo_opset/test_pos_emb.py:39…
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+q2::tests/mojo_opset/test_pos_emb.py::test_pos_emb[dtype0-padding_p… | dtype0-padding_prefill-128-… | passed |                                                                         
+
+CSV:  /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-213409-785840/results.csv
+JSON: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-213409-785840/results.json
+Failures: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261112-213409-785840/failures.log
+[WARN]  Child process exited with return value 1
+[ERROR] Get profiling data failed.
+[WARN]  Profiling running finished. May cause generating performance files to fail.
+[WARN]  Running task failed, data parsing start
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 0
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.007000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2690175
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 1
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.951000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2690176
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 10
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.465000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2698433
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 100
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.096000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2807001
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 101
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.889000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2807119
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 102
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.703000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2808643
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 103
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.589000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2808888
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 104
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.717000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2810757
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 105
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.095000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2811003
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 106
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.459000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2812773
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 107
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.587000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2812951
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 108
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.046000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2814858
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 109
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.943000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2814860
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 11
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.944000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2698424
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 110
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.270000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2816770
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 111
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.020000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2816772
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 112
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.025000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2818814
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 113
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.362000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2818886
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 114
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.210000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2820778
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 115
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.891000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2821222
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 116
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.891000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2823003
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 117
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.033000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2823087
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 118
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.524000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2825004
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 119
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.468000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2825091
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 12
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.498000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2701080
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 120
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.357000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2826996
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 121
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.585000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2827073
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 122
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.470000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2829005
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 123
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.965000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2829095
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 124
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.132000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2830915
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 125
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.142000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2830917
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 126
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.006000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2832824
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 127
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.564000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2832830
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 128
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.256000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2834451
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 129
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.033000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2834552
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 13
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.182000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2701078
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 130
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.202000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2836427
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 131
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.068000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2836517
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 132
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.859000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2838362
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 133
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.101000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2838445
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 134
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.281000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2840676
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 135
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.426000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2840599
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 136
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.524000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2842677
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 137
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.840000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2842686
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 138
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.798000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2844870
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 139
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.906000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2845749
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 14
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.981000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2703016
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 140
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.013000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2851391
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 141
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.039000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2852226
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 142
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.817000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2853487
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 143
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.819000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2854850
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 144
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.958000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2856165
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 145
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.668000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2857006
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 15
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.152000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2703014
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 16
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.997000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2705197
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 17
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.296000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2705161
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 18
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.334000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2707130
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 19
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.199000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2707201
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 2
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.939000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2691635
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 20
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.473000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2708973
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 21
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.128000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2709045
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 22
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.195000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2711220
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 23
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.201000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2711222
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 24
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.041000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2713538
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 25
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.012000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2713620
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 26
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.370000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2715428
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 27
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.561000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2715576
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 28
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.012000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2717792
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 29
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.396000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2717866
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 3
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.069000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2691713
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 30
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.418000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2725875
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 31
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.926000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2725866
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 32
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 79.240997
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2728852
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 33
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 20.268999
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2728860
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 34
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 96.180000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2730794
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 35
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.589000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2730792
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 36
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.436000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2732753
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 37
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.597000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2732751
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 38
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 56.779999
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2734744
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 39
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 1519.712036
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2734739
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 4
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.270000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2693093
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 40
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.322000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2736787
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 41
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.400000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2736796
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 42
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 34.771000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2739543
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 43
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.695000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2739675
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 44
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.738000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2741622
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 45
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 313.447998
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2741710
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 46
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.807000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2743635
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 47
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.040000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2743738
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 48
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 110.108002
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2745682
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 49
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.517000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2745768
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 5
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.010000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2693244
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 50
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.219000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2747740
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 51
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.543000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2747842
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 52
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.699000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2750112
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 53
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.784000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2750255
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 54
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 5.146000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2752526
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 55
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 24.716999
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2752528
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 56
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.932000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2754942
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 57
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.877000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2755059
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 58
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3572.954834
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2756951
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 59
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.094000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2757023
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 6
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.073000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2694887
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 60
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.493000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2759000
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 61
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 91.339996
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2759164
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 62
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.645000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2761310
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 63
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.567000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2761396
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 64
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.086000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2763829
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 65
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.931000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2763916
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 66
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 64.806999
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2765952
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 67
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.395000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2766305
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 68
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 2.533000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2768640
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 69
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.945000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2768754
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 7
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.238000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2694959
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 70
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.266000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2770758
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 71
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.554000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2770869
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 72
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.780000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2772721
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 73
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.117000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2772836
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 74
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.691000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2774224
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 75
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.409000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2774329
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 76
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.580000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2775708
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 77
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.311000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2775805
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 78
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.133000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2777267
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 79
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.661000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2777559
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 8
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.043000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2696773
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 80
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.487000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2779518
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 81
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.957000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2779961
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 82
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.621000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2782165
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 83
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.070000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2782515
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 84
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.745000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2784701
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 85
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.000000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2784818
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 86
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.752000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2786653
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 87
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.931000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2786511
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 88
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.376000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2788147
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 89
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.065000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2788142
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 9
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.779000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2696771
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 90
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.919000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2789678
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 91
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.106000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2790569
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 92
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 5.508000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2791446
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 93
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.419000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2792269
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 94
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.285000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2793085
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 95
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.907000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2793952
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 96
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.791000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2794821
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 97
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.825000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2804719
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 98
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 3.780000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2805528
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003, name is: 99
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+	2) aivector compute usage lower than 20%.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: Range_b2cb2b97546bcd85efbca38148de9ae3_high_performance_1003
+	Op Type: vector
+	Task Duration(us): 4.001000
+	Block Dim: 1
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2805646
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 0
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 151.255005
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 2689322
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Profiling results saved in //OPPROF_20261112213409_CELEVCKGRJPVNLEV
+[INFO]  Profiling data parse finished.
+[INFO]  Op profiling finish. Welcome to next use.

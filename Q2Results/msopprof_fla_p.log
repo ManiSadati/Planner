@@ -1,0 +1,46 @@
+=================================================================
+                   >>>>>   MindStudio   <<<<<
+    THE END-TO-END TOOLCHAIN TO UNLEASH HUAWEI ASCEND COMPUTE
+=================================================================
+
+[WARN]  Currently, the root permission is used, which is unrecommended. Please ensure the security of the execution environment and programs.
+[INFO]  Op profiling analysis start.
+[INFO]  Running device task: DeviceProf
+Collecting cases into /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-202726-974861
+Running 1 testcase(s) with 4 worker(s), 3600s timeout, logical NPU 0
+SKIPPED   q2::tests/fla/test_prepare_wy_repr_bwd.py::test_prepare_wy_repr_bwd_cross_platform_acc[NOTSET]
+testcase_name                                                        | shape  | status  | reason                                
+---------------------------------------------------------------------+--------+---------+---------------------------------------
+q2::tests/fla/test_prepare_wy_repr_bwd.py::test_prepare_wy_repr_bwd… | NOTSET | skipped | got empty parameter set for (filename)
+
+CSV:  /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-202726-974861/results.csv
+JSON: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-202726-974861/results.json
+Failures: /home/c50066216/Planner/bridge/out/hardware-tests/run_20261116-202726-974861/failures.log
+[INFO]  Profiling running finished. All task success.
+[INFO]  Start analyze kernel on device: device0, kernel: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100, name is: 0
+[INFO]  Save profiling data with metric [PipeUtilization] success.
+[INFO]  Save profiling data with metric [ArithmeticUtilization] success.
+[INFO]  Save profiling data with metric [L2Cache] success.
+[INFO]  Save profiling data with metric [Memory] success.
+[INFO]  Save profiling data with metric [ResourceConflictRatio] success.
+[INFO]  Save profiling data with metric [MemoryL0] success.
+[INFO]  Save profiling data with metric [MemoryUB] success.
+[INFO]  Performance Summary Report:
+
+	1) MTE2 bandwidth utilization lower than 80% when active.
+
+[INFO]  Operator Basic Information:
+
+	Op Name: StatelessRandomNormalV3_1ea4bd0e3cd9df67072d9z7amgc9c733_high_performance_100
+	Op Type: vector
+	Task Duration(us): 150.924988
+	Block Dim: 56
+	Mix Block Dim: 
+	Device Id: 0
+	Pid: 236633
+	Current Freq: 1650
+	Rated Freq: 1650
+
+[INFO]  Profiling results saved in /home/c50066216/OPPROF_20261116202726_IBIAXBMZXCUDVEWM
+[INFO]  Profiling data parse finished.
+[INFO]  Op profiling finish. Welcome to next use.
