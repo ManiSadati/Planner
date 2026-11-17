@@ -9,6 +9,7 @@ import fnmatch
 import hashlib
 import io
 import json
+import math
 import os
 import re
 import shlex
@@ -26,7 +27,8 @@ from typing import Callable, Iterable, Sequence, TypeVar
 
 DEFAULT_JOBS = 2
 DEFAULT_TIMEOUT_SECONDS = 900
-CSV_FIELDS = ("testcase_name", "shape", "status", "reason")
+CSV_FIELDS = ("testcase_name", "shape", "status", "reason", "config_runs", "successful_configs",
+              "total_compile_call_ms", "best_kernel_execution_ms", "best_config")
 ANSI_ESCAPE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
 PROGRESS_LINE = re.compile(
     r"(?:\d+%\|.*\|\s*\d+/\d+|collecting \.{3}|"
@@ -53,7 +55,11 @@ class SuiteConfig:
     repo: str
     relative_path: str
     ignores: tuple[str, ...] = ()
+<<<<<<< Updated upstream
     python_files: tuple[str, ...] = ()
+=======
+    python_files: type[str, ...] = ()
+>>>>>>> Stashed changes
 
 
 @dataclass(frozen=True)
@@ -86,15 +92,26 @@ class TestResult:
     duration_seconds: float
     raw_log: str
     reduced_log: str
+    config_runs: int = 0
+    successful_configs: int = 0
+    total_compile_call_ms: float | None = None
+    best_kernel_execution_ms: float | None = None
+    best_config: str = ""
 
 
 SUITES = (
+    SuiteConfig(
+        key="q2-fla",
+        repo="q2",
+        relative_path="tests/fla",
+    ),
     SuiteConfig(
         key="q2-fla-perf",
         repo="q2",
         relative_path="tests/fla_perf",
         ignores=("tests/fla_perf/test_causal_conv1d_bwd_gpu_perf.py",),
     ),
+<<<<<<< Updated upstream
     SuiteConfig("q2-fla", "q2", "tests/fla"),
     SuiteConfig("q2-mamba", "q2", "tests/mamba"),
     SuiteConfig("q2-flash-attention", "q2", "tests/flash_attention"),
@@ -106,6 +123,37 @@ SUITES = (
         python_files=("test_*.py", "*_test.py", "npu_*.py"),
     ),
     SuiteConfig("q2-vllm", "q2", "tests/vLLM"),
+=======
+    SuiteConfig(
+        key="q2-flash-attention",
+        repo="q2",
+        relative_path="tests/flash_attention",
+    ),
+    SuiteConfig(
+        key="q2-mamba",
+        repo="q2",
+        relative_path="tests/mamba",
+        ignores=("tests/mamba/test_mamba3_siso_fwd_kernel/test_mamba3_siso_fwd.py",),
+    ),
+    SuiteConfig(
+        key="q2-megablocks",
+        repo="q2",
+        relative_path="tests/megablocks",
+        python_files=("test_*.py", "*_test.py", "npu_*.py"),
+    ),
+    SuiteConfig(
+        key="q2-mojo-opset",
+        repo="q2",
+        relative_path="tests/mojo_opset",
+        ignores=("tests/mojo_opset/test_conv_varlen.py", "tests/mojo_opset/test_layernorm.py", "tests/mojo_opset/test_operator_dispatch.py", "tests/mojo_opset/test_store_lowrank.py"),
+    ),
+    SuiteConfig(
+        key="q2-vLLM",
+        repo="q2",
+        relative_path="tests/vLLM",
+        ignores=("tests/vLLM/test_fused_sigmoid_gating_delta_rule_update_kernel_accuracy.py",),
+    ),
+>>>>>>> Stashed changes
     SuiteConfig("q3-fbgemm-perf", "q3", "tests/fbgemm_perf"),
     SuiteConfig("q3-fla-perf", "q3", "tests/fla_perf"),
     SuiteConfig("q3-minimax-m3-perf", "q3", "tests/minimax_m3_perf"),
@@ -365,6 +413,8 @@ def collection_command(
         command.extend(("-o", f"python_files={' '.join(suite.python_files)}"))
     for ignored in suite.ignores:
         command.extend(("--ignore", ignored))
+    if suite.python_files:
+        command.extend(("-o", f"python_files={' '.join(suite.python_files)}"))
     return command
 
 
@@ -409,9 +459,12 @@ def _case_directory(output_dir: Path, case: CollectedCase) -> Path:
     return output_dir / "cases" / _slug(case.testcase_name, case.ordinal)
 
 
-def _child_environment(case: CollectedCase, case_dir: Path) -> dict[str, str]:
+def _child_environment(case: CollectedCase, case_dir: Path, all_autotune_configs: bool = False) -> dict[str, str]:
     env = os.environ.copy()
     python_paths = [str(path.resolve()) for path in _python_paths(case.suite.repo, case.repo_root)]
+    if all_autotune_configs:
+        python_paths.insert(0, str(Path(__file__).resolve().parent / "autotune_probe"))
+        env["HARDWARE_ALL_AUTOTUNE"] = "1"
     if env.get("PYTHONPATH"):
         python_paths.append(env["PYTHONPATH"])
     env.update(
@@ -447,6 +500,7 @@ def run_one_case(
     output_dir: Path,
     timeout_seconds: float,
     python_executable: str,
+    all_autotune_configs: bool = False,
 ) -> TestResult:
     case_dir = _case_directory(output_dir, case)
     work_dir = case_dir / "work"
@@ -475,7 +529,7 @@ def run_one_case(
         outcome = run_process(
             command,
             cwd=work_dir,
-            env=_child_environment(case, case_dir),
+            env=_child_environment(case, case_dir, all_autotune_configs),
             timeout_seconds=timeout_seconds,
             log_path=raw_path,
         )
@@ -512,6 +566,11 @@ def run_one_case(
             else:
                 reason = extracted_reason
 
+    summary = {}
+    if all_autotune_configs:
+        rows = write_configuration_report(raw_path, case_dir, case.testcase_name, shape)
+        summary = configuration_summary(rows)
+
     return TestResult(
         testcase_name=case.testcase_name,
         shape=shape,
@@ -522,7 +581,87 @@ def run_one_case(
         duration_seconds=round(outcome.duration_seconds, 3),
         raw_log=raw_relative,
         reduced_log=reduced_relative,
+        config_runs=sum(
+            line.startswith("CONFIG_RUN ") and line.endswith("START")
+            for line in raw_path.read_text(encoding="utf-8", errors="replace").splitlines()
+        ),
+        successful_configs=sum(
+            line.startswith("CONFIG_RUN ") and line.endswith((" SUCCESS", " SUBMITTED"))
+            for line in raw_path.read_text(encoding="utf-8", errors="replace").splitlines()
+        ),
+        **summary,
     )
+
+
+def configuration_summary(rows: Sequence[dict]) -> dict:
+    """Do not compare execution times belonging to unrelated kernels."""
+    compiled = [row for row in rows if row["compile_calls"]]
+    measured = [row for row in rows if row["status"] == "benchmarked"]
+    comparable = len({(row["kernel"], row["shape"]) for row in rows}) == 1
+    best = min(measured, key=lambda row: row["execution_median_ms"])  if measured and comparable else None
+    return{
+        "total_compile_call_ms": round(sum(float(row["compile_call_ms"]) for row in compiled), 3) if compiled else None,
+        "best_kernel_execution_ms": best["execution_median_ms"] if best else None,
+        "best_config": best["config"] if best else "",
+    }
+
+
+def write_configuration_report(raw_path: Path, case_dir: Path, testcase: str, shape: str) -> list[dict]:
+    """Report observed attempts; abset execution timings are never fabricated."""
+    rows: list[dict] = []
+    active = None
+    labels: dict[str, dict] = {}
+    for line in raw_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        if line.startswith("CONFIG_RUN ") and line.endswith(" START"):
+            label = line[len("CONFIG_RUN "):-len(" START")]
+            autotune = label.startswith("autotune ")
+            kernel, _, config = label.removeprefix("autotune ").partition(": " if autotune else " constexpr=")
+            active = dict(attempt=len(rows) + 1, testcase_name=testcase, shape=shape,
+                          kernel=kernel, config=config, kind="autotune" if autotune else "fixed",
+                          compile_calls=0, compile_errors=0, compile_call_ms="",
+                          execution_median_ms="", execution_p20_ms="", execution_p80_ms="",
+                          status="unfinished", reason="", correctness="not_checked_per_config")
+            rows.append(active)
+            labels[label] = active
+        elif line.startswith("AUTOTUNE compile_call_ms=") and active is not None:
+            match = re.search(r"compile_call_ms=([0-9.eE+-]+) status=(\w+)", line)
+            if match:
+                active["compile_calls"] += 1
+                active["compile_errors"] += match[2] == "error"
+                active["compile_call_ms"] = round(float(active["compile_call_ms"] or 0) + float(match[1]), 3)
+        elif line.startswith("CONFIG_RUN "):
+            text = line[len("CONFIG_RUN "):]
+            if " timings_ms=" in text:
+                label, values = text.rsplit(" timings_ms=", 1)
+                row = labels.get(label)
+                if row is not None:
+                    try:
+                        timings = [float(v.strip()) for v in values.strip("[]() ").split(",")]
+                    except ValueError:
+                        continue
+                    finite = bool(timings) and all(math.isfinite(v) for v in timings)
+                    row["status"] = "benchmarked" if finite else "rejected"
+                    if finite:
+                        for field, value in zip(("execution_median_ms", "execution_p20_ms", "execution_p80_ms"), timings):
+                            row[field] = value
+            elif text.endswith(" SUBMITTED"):
+                row = labels.get(text[:-len(" SUBMITTED")])
+                if row is not None:
+                    row["status"] = "submitted"
+            elif " ERROR" in text:
+                label, reason = text.split(" ERROR ", 1)
+                row = labels.get(label)
+                if row is not None:
+                    row.update(status="error", reason=reason)
+    fields = ("attempt", "testcase_name", "shape", "kernel", "config", "kind", "compile_calls",
+              "compile_errors", "compile_call_ms", "execution_median_ms", "execution_p20_ms",
+              "execution_p80_ms", "status", "reason", "correctness")
+    buffer = io.StringIO(newline="")
+    writer = csv.DictWriter(buffer, fieldnames=fields)
+    writer.writeheader()
+    writer.writerows(rows)
+    _atomic_write(case_dir / "configuration_results.csv", buffer.getvalue())
+    return rows
 
 
 def _failure_result(
@@ -679,6 +818,10 @@ def _parser() -> argparse.ArgumentParser:
         description="Run Q2 tests and Q3 pytest benchmarks through a bounded queue on one A5 NPU."
     )
     parser.add_argument("--repo", choices=("all", "q2", "q3"), default="all")
+    parser.add_argument(
+        "--all-autotune-configs", action="store_true",
+        help="benchmark all declared Triton tuning candidates without pruning or disk tuning cache; log candidate timings in raw.log",
+    )
     parser.add_argument("--q2-root", type=Path, default=_default_root("q2"))
     parser.add_argument("--q3-root", type=Path, default=_default_root("q3"))
     parser.add_argument(
@@ -844,6 +987,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             output_dir=output_dir,
             timeout_seconds=args.timeout,
             python_executable=args.python,
+            all_autotune_configs=args.all_autotune_configs,
         ),
         on_error=lambda case, error: _failure_result(case, error, output_dir),
         on_result=record_completion,
