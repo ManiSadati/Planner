@@ -144,6 +144,83 @@ For the later LLVM/HIVM IR handed from `hivmc-a5` into CCE `bisheng`, see
 `NPUIR/coding-guide/llvm-ir-capture.md`. That file is normally temporary and
 needs to be copied while the compiler is running.
 
+## Q2 Triton Kernel tests
+
+The Q2 simulator wrapper uses the same environment and the local
+`$NPU_IR_ROOT/build/install/bin/bishengir-compile`. Run it from a normal
+terminal (Codex needs execution outside its sandbox for simulator sockets):
+
+```bash
+cd "$HOME/Planner"
+export CANN_ROOT=/home/a84369921/Ascend/cann-9.1.0-beta.3
+export Q2_ROOT="$HOME/Q2TritonKernel"
+
+# Minimal numerical smoke check; verified on the local simulator.
+bash bridge/tools/run_q2_simulator.sh --backend cce --tokens 16 --chunk-size 16
+
+# Tiny correctness check: original Q2 kernel, CPU input/reference,
+# B=1, T=64, H=1, chunk_size=64, FP32/IEEE.
+bash bridge/tools/run_q2_simulator.sh --backend cce
+bash bridge/tools/run_q2_simulator.sh --backend ptodsl
+
+# Original pytest cases: list all matching nodes, then run only the first.
+bash bridge/tools/run_q2_simulator.sh --pattern '*test_solve_tril*' --list-tests
+bash bridge/tools/run_q2_simulator.sh --backend ptodsl \
+  --pattern '*test_solve_tril*' --max-cases 1
+
+# Explicit smallest fixed-length solve_tril performance case in Q2.
+bash bridge/tools/run_q2_simulator.sh --backend ptodsl \
+  --pytest-node 'tests/fla_perf/test_solve_tril_perf.py::test_solve_tril_perf[B1-T1024-H32-chunk_size64]'
+```
+
+`--pattern` is a shell-quoted glob against Q2 node IDs; include the filename
+in the pattern so collection can avoid unrelated suites. `--max-cases 0`
+runs all matches. This limits case count; it does not shrink original test
+shapes. Even the smallest original solve-tril case is much larger than the
+tiny check. Use `--kernel solve_tril_mxr` for the other solve-tril variant.
+BT=16 takes a different kernel path and does not exercise the BT=64 Cube
+template coverage, so keep the default chunk size when reproducing that issue.
+
+For filename selection with reduced inputs, add `--small-config`:
+
+```bash
+bash bridge/tools/run_q2_simulator.sh --backend cce \
+  --pattern 'tests/fla_perf/*test_solve_tril*' --small-config --limit 0 --dry-run
+bash bridge/tools/run_q2_simulator.sh --backend ptodsl \
+  --pattern 'tests/fla_perf/*test_solve_tril*' --small-config --limit 0
+```
+
+This selects one correctness adapter per matching fixed-length or varlen
+solve-tril function (four total), rather than each original shape parameter.
+Defaults are B=1, T=64, H=1, BT=64; `--tokens 16 --chunk-size 16` shrinks them
+further but changes template coverage. Varlen uses one aligned sequence and
+explicit chunk indices. These are reduced kernel checks, not execution of the
+original pytest bodies or comprehensive varlen correctness tests. Selection of
+all four adapters was verified with dry-run; numerical verification so far is
+for the fixed-length solve_tril CCE BT=16 check only.
+`--limit` aliases `--max-cases`; `--dry-run` aliases `--list-tests`.
+In small-config mode dry-run also applies the limit.
+
+For original tests importing `profiling_test`, the runner replaces the hardware
+timing loop with one call and synchronization. Original performance tests do
+not assert numerical correctness; the tiny mode compares against a CPU inverse.
+Original tests still execute their NPU input-generation/helper operators, which
+can make simulation slow. This is functional/compiler debugging, not A5 hardware
+performance measurement.
+
+Each invocation writes `run.log`, `cache/`, `dump/`, `logs/`, `profile/`, and
+`test-exit-code` under `$HOME/tmp/q2-simulator/`. Set `Q2_SIM_OUTPUT` to choose
+a new output directory. The wrapper propagates Python failures even if msprof
+returns success. PTODSL failures such as missing FP32 IEEE MmadL1, ND2NZ, or
+Fixpipe contracts are compiler coverage failures; simulator startup alone does
+not mean the Q2 kernel ran.
+
+The local compiler needs all four A5 bitcode files in its adjacent `../lib`:
+`meta_op.aic.c310.bc`, `meta_op.aiv.c310.bc`,
+`meta_op.mix.aic.c310.bc`, and `meta_op.mix.aiv.c310.bc`.
+If these are built under `build/lib/` but missing from `build/install/lib/`,
+install the template products before testing.
+
 ## Compatibility Details
 
 `TRITON_DISABLE_FFTS=1` is required for this simulator path. Without it, the

@@ -133,7 +133,7 @@ Commit `9d97eff1240434e537e45ee9154c65df80208e2e` added:
 
 ```text
 bishengir/lib/Template/lib/RegBase/Cube/nd2nz_mmadl1_64_ptodsl.py
-bishengir/lib/Template/lib/RegBase/Cube/ptodsl_64x64_blockers.md
+bishengir/lib/Template/lib/RegBase/Cube/ptodsl_blockers.md
 ```
 
 The source has been generalized from one fixed whole-kernel 64x64 case into a

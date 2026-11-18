@@ -55,12 +55,7 @@ class SuiteConfig:
     repo: str
     relative_path: str
     ignores: tuple[str, ...] = ()
-<<<<<<< Updated upstream
     python_files: tuple[str, ...] = ()
-=======
-    python_files: type[str, ...] = ()
->>>>>>> Stashed changes
-
 
 @dataclass(frozen=True)
 class CollectedCase:
@@ -111,19 +106,6 @@ SUITES = (
         relative_path="tests/fla_perf",
         ignores=("tests/fla_perf/test_causal_conv1d_bwd_gpu_perf.py",),
     ),
-<<<<<<< Updated upstream
-    SuiteConfig("q2-fla", "q2", "tests/fla"),
-    SuiteConfig("q2-mamba", "q2", "tests/mamba"),
-    SuiteConfig("q2-flash-attention", "q2", "tests/flash_attention"),
-    SuiteConfig("q2-mojo-opset", "q2", "tests/mojo_opset"),
-    SuiteConfig(
-        "q2-megablocks",
-        "q2",
-        "tests/megablocks",
-        python_files=("test_*.py", "*_test.py", "npu_*.py"),
-    ),
-    SuiteConfig("q2-vllm", "q2", "tests/vLLM"),
-=======
     SuiteConfig(
         key="q2-flash-attention",
         repo="q2",
@@ -153,7 +135,6 @@ SUITES = (
         relative_path="tests/vLLM",
         ignores=("tests/vLLM/test_fused_sigmoid_gating_delta_rule_update_kernel_accuracy.py",),
     ),
->>>>>>> Stashed changes
     SuiteConfig("q3-fbgemm-perf", "q3", "tests/fbgemm_perf"),
     SuiteConfig("q3-fla-perf", "q3", "tests/fla_perf"),
     SuiteConfig("q3-minimax-m3-perf", "q3", "tests/minimax_m3_perf"),

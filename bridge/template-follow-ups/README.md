@@ -7,6 +7,7 @@ Track compatibility workarounds, missing behavior, and cleanup tasks here.
 | 01 | MmadL1 | `todo` | [Metadata signature cleanup](01-mmadl1-todo-metadata-signature-cleanup.md) | Deferred refactor; review current metadata usage before implementation. |
 | 02 | MmadL1 / Fixpipe | `missing` | [Unit-flag group coordination](02-mmadl1-fixpipe-missing-unit-flag-group-coordination.md) | Not implemented; no runtime failure isolated specifically to this gap. |
 | 03 | Fixpipe | `ptoas-blocker` | [Selected-pointer store alignment](03-fixpipe-ptoas-blocker-selected-pointer-alignment.md) | NPU-IR workaround implemented; performance impact unmeasured. |
+| 04 | Fixpipe | `missing` | [Controls in NZ2NZ replacement](04-fixpipe-missing-controls-in-nz2nz-replacement.md) | Preservation change reverted; replacement can lose scale and explicit unit-flag controls. |
 
 ## Naming new notes
 
