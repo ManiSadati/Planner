@@ -61,8 +61,6 @@ local_settings.py
 db.sqlite3
 db.sqlite3-journal
 
-!Q2Results/*.log
-
 # Flask stuff:
 instance/
 .webassets-cache
@@ -225,3 +223,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+Q2Results/
