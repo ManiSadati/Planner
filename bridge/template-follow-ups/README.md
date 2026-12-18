@@ -8,6 +8,7 @@ Track compatibility workarounds, missing behavior, and cleanup tasks here.
 | 02 | MmadL1 / Fixpipe | `missing` | [Unit-flag group coordination](02-mmadl1-fixpipe-missing-unit-flag-group-coordination.md) | Not implemented; no runtime failure isolated specifically to this gap. |
 | 03 | Fixpipe | `ptoas-blocker` | [Selected-pointer store alignment](03-fixpipe-ptoas-blocker-selected-pointer-alignment.md) | NPU-IR workaround implemented; performance impact unmeasured. |
 | 04 | Fixpipe | `missing` | [Controls in NZ2NZ replacement](04-fixpipe-missing-controls-in-nz2nz-replacement.md) | Preservation change reverted; replacement can lose scale and explicit unit-flag controls. |
+| 05 | UB → GM store | `ptoas-blocker` | [I32 permuted masked-store alignment](05-store-ptoas-blocker-i32-permuted-masked-store-alignment.md) | Reproduce on the pinned PTOAS revision to confirm whether the alignment failure remains. |
 
 ## Naming new notes
 

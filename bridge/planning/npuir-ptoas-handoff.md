@@ -67,12 +67,15 @@ python3 ~/Planner/ptodsl-agents/scripts/inventory.py --root ~/AscendNPU-IR
 
 ## Open work and dependency issues
 
+Detailed follow-up notes, reproducers, and status are indexed in
+[`bridge/template-follow-ups/`](../template-follow-ups/README.md).
+
 | Type | Owner | Issue and next step |
 | --- | --- | --- |
 | Missing implementation | Bridge and native ABI | **MmadL1/Fixpipe unit-flag groups.** PTODSL already handles the unit-flag mode on supported paths. Forward the additional `unit_flag_group_id` through both adapters and reproduce the native shared-state resolver, including partial-tile synchronization and marker clearing. Mixed CCE/PTODSL producer-consumer pairs must share compatible state. Test modes 0/2/3, full/partial tiles and repeated groups. [Group coordination](../template-follow-ups/02-mmadl1-fixpipe-missing-unit-flag-group-coordination.md) |
 | NPU-IR blocker | NPU-IR | **InlineFixpipe drops controls** when replacing NZ2ND with NZ2NZ for L1 split/merge. The replacement loses `quant_scale`, `unit_flag_cond`, `unit_flag_mode` and `unit_flag_group_id`. The local fix was reverted in favor of the upstream pass. Coordinate an NPU-IR fix and validate both flows. [Reproducer and status](../template-follow-ups/04-fixpipe-missing-controls-in-nz2nz-replacement.md) |
 | PTOAS blocker | PTOAS | **Normal F32 → BF16 L0C-to-CBUF Fixpipe.** The recorded generation failure comes from NZ2NZ verification requiring an F32 destination. Recheck on the pinned build, then resolve destination typing, verifier and intrinsic lowering before enabling the resource. [Compatibility note](../designs/fixpipe-normal-f32-bf16-cbuf-compatibility.md) |
-| PTOAS regression to retest | PTOAS and bridge | **Masked UB-store alignment.** The bridge has a workaround that branches stores on selected UB pointers. Separately, the I32 permuted UB→GM testcase hit a proof failure on an aligned base plus a dynamic offset divisible by 32 bytes. The new pin contains alignment changes. Rerun both reproducers before filing a backend gap or removing the workaround. [Selected pointers](../template-follow-ups/03-fixpipe-ptoas-blocker-selected-pointer-alignment.md) · [Scaled offsets](../template-follow-ups/store-i32-permuted-masked-store-alignment.md) |
+| PTOAS regression to retest | PTOAS and bridge | **Masked UB-store alignment.** The bridge has a workaround that branches stores on selected UB pointers. Separately, the I32 permuted UB→GM testcase hit a proof failure on an aligned base plus a dynamic offset divisible by 32 bytes. The new pin contains alignment changes. Rerun both reproducers before filing a backend gap or removing the workaround. [Selected pointers](../template-follow-ups/03-fixpipe-ptoas-blocker-selected-pointer-alignment.md) · [Scaled offsets](../template-follow-ups/05-store-ptoas-blocker-i32-permuted-masked-store-alignment.md) |
 | Resolved dependency | PTOAS | **A5 `PIPE_S` intra-block set/wait is resolved in source.** Fix `eeaec5154` (#1734) is in the pinned revision. Rebuild or select the matching PTOAS binary before retesting. |
 | Setup issue | PTOAS | Fresh recursive submodule setup can still fail because PTOAS tracks `3rdparty/VfSimulator` without a URL in `.gitmodules`. Use top-level `git submodule update --init` and coordinate simulator setup separately if required. |
 | Missing coverage | Bridge | **Missing variants and unsupported configurations.** Packed signed-I4 MmadL1 needs separate packed-layout work if required. Recheck batched/bias/result forms, ND2NZ stride/padding/layout cases and Fixpipe split/quantization controls against fresh Q2 IR. I64 rank-3 broadcast and NORM rank-0 / ONEPT rank-1 stores have no registered PTODSL resources in this snapshot. [I4 analysis](mmadl1_i4_pto_support_analysis.md) · [Historical Q2 gaps](q2_triton_template_coverage_gaps.md) |
@@ -170,6 +173,45 @@ Python settings before running it on a new machine.
 
 The four I64 entry points call the shared `run_i64_parallel.sh` wrapper.
 Keep them with their Python runner files and `i64_parallel_utils.py`.
+
+#### Test the parallel runners
+
+Run these checks when changing case discovery, filters, parallel job isolation,
+timeout handling, or failure reporting. The five `test_run_*_parallel.py` files
+use Python's built-in `unittest` and mock profiler processes. They need the
+AscendNPU-IR checkout for the testcase catalogs and run without an NPU.
+
+```bash
+cd "$PLANNER_ROOT"
+export ASCEND_NPU_IR_ROOT="$HOME/AscendNPU-IR"
+python3 -m unittest discover -s bridge/tools -p 'test_run_*_parallel.py' -v
+```
+
+#### Run a targeted Q2 case in the A5 simulator
+
+Use `run_q2_simulator.sh` for a local reproduction. It sources the simulator
+environment, then launches `run_q2_simulator.py` under `msprof op simulator`.
+Set `CANN_ROOT` to your simulator-compatible CANN installation as above.
+This wrapper expects the installed compiler under
+`$NPU_IR_ROOT/build/install/bin`. For the PTODSL comparison, configure the
+matching PTOAS executable and libraries using the build guide in step 1.
+
+```bash
+cd "$PLANNER_ROOT"
+export NPU_IR_ROOT="$ASCEND_NPU_IR_ROOT"
+export NPU_IR_SIM_VENV="$HOME/.venv/npuir-sim-3.6-bridge-support"
+export Q2_ROOT="$HOME/Q2TritonKernel"
+export TRITON_NPU_COMPILER_PATH="$NPU_IR_ROOT/build/install/bin"
+export TRITON_PTOAS_PATH="$PTOAS_BUILD/install/bin/ptoas"
+
+bash bridge/tools/run_q2_simulator.sh --backend cce --kernel solve_tril
+bash bridge/tools/run_q2_simulator.sh --backend ptodsl --kernel solve_tril
+```
+
+These commands run the small built-in correctness case. To reproduce an
+original Q2 pytest testcase, replace `--kernel solve_tril` with
+`--pytest-node '<exact pytest node ID>'`. The wrapper prints the output
+directory containing `run.log`, profiles, and dumps.
 
 ### 4. Run Q2 tests in Docker on A5 hardware
 
