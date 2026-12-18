@@ -19,6 +19,18 @@ At the start of each meaningful Planner task, Codex must read:
 
 If `human/` and `bridge/` disagree, `human/` wins. Codex should briefly report the mismatch instead of silently rewriting the human intent.
 
+### PTODSL instance task reading exception
+
+For work explicitly using `ptodsl-agents`, follow its short AGENTS.md contract,
+assigned role and READING.md index instead of the blanket startup reading list
+above. This exception changes document loading, not ownership, authorization or
+engineering rules in this contract. Do not preload human/HighLevelOverview.md,
+bridge/planning/README.md or unrelated explorer reports for routine instance
+work. Consult the relevant human/bridge/architecture documents and recent
+explorer evidence when scope changes policy, architecture, toolchains or depends
+on upstream movement. Existing loaded instructions remain applicable. Do not
+edit human/ or independent agent configurations as part of this exception.
+
 ## Folder Ownership
 
 `human/` is written by the human project owner. Codex must not edit files under `human/` unless the human explicitly asks for that exact edit.
