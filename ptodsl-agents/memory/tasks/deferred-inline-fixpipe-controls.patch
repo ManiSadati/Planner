@@ -1,0 +1,79 @@
+diff --git a/bishengir/lib/Dialect/HIVM/Transforms/InlineFixpipe.cpp b/bishengir/lib/Dialect/HIVM/Transforms/InlineFixpipe.cpp
+index b1fe55c97..3ad3ab2b3 100644
+--- a/bishengir/lib/Dialect/HIVM/Transforms/InlineFixpipe.cpp
++++ b/bishengir/lib/Dialect/HIVM/Transforms/InlineFixpipe.cpp
+@@ -483,15 +483,22 @@ static FixpipeOp convertNz2NdFixpipeToNz2Nz(PatternRewriter &rewriter,
+   auto subBlockIdx = op.getSubBlockIdxAttr();
+   auto preQuant = op.getPreQuantAttr();
+   auto preRelu = op.getPreReluAttr();
++  auto c0PadEn = op.getC0PadEnAttr();
++  Value quantScale = op.getQuantScale();
++  SmallVector<Value> unitFlagCond(op.getUnitFlagCond().begin(),
++                                 op.getUnitFlagCond().end());
++  auto unitFlagMode = op.getUnitFlagModeAttr();
++  auto unitFlagGroupId = op.getUnitFlagGroupIdAttr();
+ 
+   rewriter.setInsertionPoint(op);
+   Value fixpipeInit =
+       rewriter.create<mlir::tensor::EmptyOp>(loc, dstTy, mlir::ValueRange{});
+   auto newOp = rewriter.replaceOpWithNewOp<FixpipeOp>(
+-      op, /*result_tensor=*/fixpipeInit.getType(), src, fixpipeInit,
++      op, /*result_tensor=*/fixpipeInit.getType(), src, fixpipeInit, unitFlagCond,
+       FixpipeDMAModeAttr::get(rewriter.getContext(), FixpipeDMAMode::NZ2NZ),
+       dualDstMode, subBlockIdx, preQuant, preRelu,
+-      rewriter.getBoolAttr(channelSplit));
++      rewriter.getBoolAttr(channelSplit), c0PadEn, quantScale, unitFlagMode,
++      unitFlagGroupId);
+   return newOp;
+ }
+ 
+diff --git a/bishengir/test/Dialect/HIVM/Regbase/inline-fixpipe-enable-fixpipe-nz2nz.mlir b/bishengir/test/Dialect/HIVM/Regbase/inline-fixpipe-enable-fixpipe-nz2nz.mlir
+index f31d3a8ff..41cda45c9 100644
+--- a/bishengir/test/Dialect/HIVM/Regbase/inline-fixpipe-enable-fixpipe-nz2nz.mlir
++++ b/bishengir/test/Dialect/HIVM/Regbase/inline-fixpipe-enable-fixpipe-nz2nz.mlir
+@@ -365,3 +365,45 @@ module attributes {hacc.target = #hacc.target<"Ascend950PR_9579">} {
+     return %10 : tensor<37x96xf32>
+   }
+ }
++
++// -----
++
++// Rebuilding the NZ2ND operation with a fractal L1 destination must preserve
++// explicit controls, including the runtime scale and unit-flag condition.
++// CHECK-LABEL: func.func @dotdot_preserve_fixpipe_controls(
++// CHECK-SAME: %[[SCALE:[^:]+]]: f32, %[[ENABLE:[^:]+]]: i1
++// CHECK: %[[CONTROLLED:.*]] = hivm.hir.fixpipe
++// CHECK-SAME: c0_pad_en = false
++// CHECK-SAME: channel_split = true
++// CHECK-SAME: pre_quant = #hivm.fixpipe_pre_quant_mode<QF322F32_PRE>
++// CHECK-SAME: unit_flag_group_id = 7 : i64
++// CHECK-SAME: outs(%{{.*}} : tensor<2x1x16x8xf32>)
++// CHECK-SAME: quant_scale = %[[SCALE]] : f32
++// CHECK-SAME: unit_flag_mode([#hivm.unit_flag<ENABLED_WITH_UPDATE>])
++// CHECK-SAME: unit_flag_cond(%[[ENABLE]])
++// CHECK: hivm.hir.mmadL1 {{.*}}ins(%[[CONTROLLED]]
++module attributes {hacc.target = #hacc.target<"Ascend950PR_9579">} {
++  func.func @dotdot_preserve_fixpipe_controls(
++      %a: tensor<16x16xf16>, %b: tensor<16x16xf16>, %b2: tensor<16x16xf32>,
++      %scale: f32, %enable: i1) -> tensor<16x16xf32> {
++    %true = arith.constant true
++    %c16 = arith.constant 16 : index
++    %out0 = tensor.empty() : tensor<16x16xf32>
++    %mmad0 = hivm.hir.mmadL1 {fixpipe_for_result_already_inserted = true}
++        ins(%a, %b, %true, %c16, %c16, %c16 : tensor<16x16xf16>, tensor<16x16xf16>, i1, index, index, index)
++        outs(%out0 : tensor<16x16xf32>) -> tensor<16x16xf32>
++    %fp_dst = tensor.empty() : tensor<16x16xf32>
++    %fp = hivm.hir.fixpipe {dma_mode = #hivm.dma_mode<nz2nd>,
++        pre_quant = #hivm.fixpipe_pre_quant_mode<QF322F32_PRE>,
++        c0_pad_en = false, unit_flag_group_id = 7 : i64}
++        ins(%mmad0 : tensor<16x16xf32>) outs(%fp_dst : tensor<16x16xf32>)
++        quant_scale = %scale : f32
++        unit_flag_mode([#hivm.unit_flag<ENABLED_WITH_UPDATE>])
++        unit_flag_cond(%enable) -> tensor<16x16xf32>
++    %out1 = tensor.empty() : tensor<16x16xf32>
++    %mmad1 = hivm.hir.mmadL1 {fixpipe_for_result_already_inserted = true}
++        ins(%fp, %b2, %true, %c16, %c16, %c16 : tensor<16x16xf32>, tensor<16x16xf32>, i1, index, index, index)
++        outs(%out1 : tensor<16x16xf32>) -> tensor<16x16xf32>
++    return %mmad1 : tensor<16x16xf32>
++  }
++}

@@ -1,0 +1,15 @@
+# ND2NZ current contracts (2026-10-29 follow-up)
+
+Supersedes earlier guidance that exported ND2NZ helpers should retain `_gm_l1` names. User explicitly requested native instance names with bridge prefix: `__pto_nd2nz_half`, `__pto_nd2nz_bfloat16_t`, `__pto_nd2nz_int8_t`, `__pto_nd2nz_float`, `__pto_nd2nz_float8_e4m3_t`, `__pto_nd2nz_float8_e5m2_t`; newly added integer variants use __pto_nd2nz_int16_t/int32_t/uint8_t/uint16_t/uint32_t. Internal resource keys and filenames still end `_gm_l1` by choice to minimize edits. Explain export name versus resource key explicitly in command handoffs.
+
+Helper ABI remains two typed pointers plus four i64s; it is NOT the native pair-of-memrefs ABI. Structured ND2NZ adaptation must run before native lowering. Exact resources + unsupported descriptor calls now trigger strict resolver ABI errors; keep rejection tests separate from supported-layout positive modules, do not weaken resolver to force green tests. Native type naming honors unsigned integer signedness; select helper by native identity rather than integer bit width alone.
+
+Shared nonbias body: source byte stride / element_bytes -> element stride; cutoff <65535 elements; C0=32/element_bytes. B8 cols<32 forces loop3 pitch1; other widths retain destination stride0/stride2. Long stride loops rows: src+row*elementStride, dst+row*C0; shape(1,cols), src_layout(0), dst_group(1,0,parentPitch,0). Bias/padding/init are separate. Wrapper element_bytes is generation-time information, not a runtime ABI argument.
+
+Generation: compound make_probe_kernel used existing ND2NZ+MmadL1+Fixpipe, extracting requested function only. Five new integer movement types use make_nd2nz_probe_kernel, since the compound matmul cannot represent all of them. Probe code is not executed. Separate Fixpipe probes already existed for variants not represented by compound path. Avoid conflating generator probe, compiler conversion fixture, and numerical runtime test.
+
+Existing runtime fixture uses tl.dot; INT8 already supported, but adding wider/unsigned types there cannot provide valid coverage for all. Pure ND2NZ runtime tests need independent readback/expected-NZ-layout comparison. Source confirms PTO mte_l1_ub + mte_ub_gm operations and native NZ2ND declarations for all integer types; a working end-to-end numerical harness remains UNIMPLEMENTED/UNVALIDATED. Do not claim transfer-op existence proves runtime support or new integer numerical passes.
+
+User runs all template generation/builds/conversion/runtime tests. Supply matching Python environment, generate .tmp then move on success, rebuild installed compiler/resources. Preserve protected MmadL1 runners. Relevant tasks: ../tasks/2026-10-29-nd2nz-five-instances.md, ../tasks/2026-10-29-nd2nz-more-integers.md, ../tasks/2026-10-30-nd2nz-native-body.md.
+
+2026-10-30 module split: current generator filename is `nd2nz_ptodsl.py`; Fixpipe is `fixpipe_ptodsl.py`. The old combined generator was removed. Earlier command examples using nd2nz_fixpipe_ptodsl.py are historical; update the script path only, keeping instance keys and environment. See ../tasks/2026-10-30-split-nd2nz-fixpipe.md for current checkout scope.

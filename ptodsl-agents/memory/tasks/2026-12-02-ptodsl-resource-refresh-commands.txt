@@ -1,0 +1,225 @@
+# Run one line at a time in Bash. Stop on any error.
+cd /home/c50066216/AscendNPU-IR
+source ~/.bashrc
+regbase="$PWD/bishengir/lib/Template/lib/RegBase"
+pto_python="$HOME/.venv/npuir-sim-system/bin/python3.10"
+pto_pythonpath="$PWD/build-ptoas-selected/python"
+scratch="$(mktemp -d /tmp/ptodsl-refresh.XXXXXX)"
+mkdir -p "$scratch/Cube" "$scratch/Vector"
+opt="$PWD/build-selected-template-commits/bin/bishengir-opt"
+PYTHONPATH="$pto_pythonpath" "$pto_python" -c 'from ptodsl import pto; print(pto.__file__)'
+
+# Generate 37 Cube resources into scratch
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/fixpipe_ptodsl.py" --emit-instantiation fixpipe_nz2dn_dual_float_to_float_4d_to_2d_ubuf > "$scratch/Cube/fixpipe_nz2dn_dual_float_to_float_4d_to_2d_ubuf.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/fixpipe_ptodsl.py" --emit-instantiation fixpipe_nz2nd_dual_float_to_float_4d_to_2d_ubuf > "$scratch/Cube/fixpipe_nz2nd_dual_float_to_float_4d_to_2d_ubuf.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/fixpipe_ptodsl.py" --emit-instantiation fixpipe_nz2nd_dual_int32_t_to_int32_t_4d_to_2d_ubuf > "$scratch/Cube/fixpipe_nz2nd_dual_int32_t_to_int32_t_4d_to_2d_ubuf.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_bf16_f32_nn > "$scratch/Cube/mmadl1_bf16_f32_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_bf16_f32_ta > "$scratch/Cube/mmadl1_bf16_f32_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_bf16_f32_ta_tb > "$scratch/Cube/mmadl1_bf16_f32_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_bf16_f32_tb > "$scratch/Cube/mmadl1_bf16_f32_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f16_f32_nn > "$scratch/Cube/mmadl1_f16_f32_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f16_f32_ta > "$scratch/Cube/mmadl1_f16_f32_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f16_f32_ta_tb > "$scratch/Cube/mmadl1_f16_f32_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f16_f32_tb > "$scratch/Cube/mmadl1_f16_f32_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_hf32_nn > "$scratch/Cube/mmadl1_f32_f32_hf32_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_hf32_ta > "$scratch/Cube/mmadl1_f32_f32_hf32_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_hf32_ta_tb > "$scratch/Cube/mmadl1_f32_f32_hf32_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_hf32_tb > "$scratch/Cube/mmadl1_f32_f32_hf32_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_ieee_nn > "$scratch/Cube/mmadl1_f32_f32_ieee_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_ieee_ta > "$scratch/Cube/mmadl1_f32_f32_ieee_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_ieee_ta_tb > "$scratch/Cube/mmadl1_f32_f32_ieee_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f32_f32_ieee_tb > "$scratch/Cube/mmadl1_f32_f32_ieee_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e4m3_f32_nn > "$scratch/Cube/mmadl1_f8e4m3_f32_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e4m3_f32_ta > "$scratch/Cube/mmadl1_f8e4m3_f32_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e4m3_f32_ta_tb > "$scratch/Cube/mmadl1_f8e4m3_f32_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e4m3_f32_tb > "$scratch/Cube/mmadl1_f8e4m3_f32_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e5m2_f32_nn > "$scratch/Cube/mmadl1_f8e5m2_f32_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e5m2_f32_ta > "$scratch/Cube/mmadl1_f8e5m2_f32_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e5m2_f32_ta_tb > "$scratch/Cube/mmadl1_f8e5m2_f32_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_f8e5m2_f32_tb > "$scratch/Cube/mmadl1_f8e5m2_f32_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_i8_i32_nn > "$scratch/Cube/mmadl1_i8_i32_nn.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_i8_i32_ta > "$scratch/Cube/mmadl1_i8_i32_ta.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_i8_i32_ta_tb > "$scratch/Cube/mmadl1_i8_i32_ta_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/mmadl1_ptodsl.py" --emit-instantiation mmadl1_i8_i32_tb > "$scratch/Cube/mmadl1_i8_i32_tb.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/nd2nz_ptodsl.py" --emit-instantiation nd2nz_bf16_gm_l1 > "$scratch/Cube/nd2nz_bf16_gm_l1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/nd2nz_ptodsl.py" --emit-instantiation nd2nz_f16_gm_l1 > "$scratch/Cube/nd2nz_f16_gm_l1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/nd2nz_ptodsl.py" --emit-instantiation nd2nz_f32_gm_l1 > "$scratch/Cube/nd2nz_f32_gm_l1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/nd2nz_ptodsl.py" --emit-instantiation nd2nz_f8e4m3_gm_l1 > "$scratch/Cube/nd2nz_f8e4m3_gm_l1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/nd2nz_ptodsl.py" --emit-instantiation nd2nz_f8e5m2_gm_l1 > "$scratch/Cube/nd2nz_f8e5m2_gm_l1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Cube/nd2nz_ptodsl.py" --emit-instantiation nd2nz_i8_gm_l1 > "$scratch/Cube/nd2nz_i8_gm_l1.mlir"
+
+# Generate 62 Vector resources into scratch
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_cbuf_ptodsl.py" --emit-instantiation copy_ubuf_to_cbuf_2d_bfloat16_t > "$scratch/Vector/copy_ubuf_to_cbuf_2d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_cbuf_ptodsl.py" --emit-instantiation copy_ubuf_to_cbuf_2d_float > "$scratch/Vector/copy_ubuf_to_cbuf_2d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_cbuf_ptodsl.py" --emit-instantiation copy_ubuf_to_cbuf_2d_float8_e4m3_t > "$scratch/Vector/copy_ubuf_to_cbuf_2d_float8_e4m3_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_cbuf_ptodsl.py" --emit-instantiation copy_ubuf_to_cbuf_2d_float8_e5m2_t > "$scratch/Vector/copy_ubuf_to_cbuf_2d_float8_e5m2_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_cbuf_ptodsl.py" --emit-instantiation copy_ubuf_to_cbuf_2d_half > "$scratch/Vector/copy_ubuf_to_cbuf_2d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_bfloat16_t > "$scratch/Vector/copy_ubuf_to_ubuf_1d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_float > "$scratch/Vector/copy_ubuf_to_ubuf_1d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_half > "$scratch/Vector/copy_ubuf_to_ubuf_1d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_int16_t > "$scratch/Vector/copy_ubuf_to_ubuf_1d_int16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_int32_t > "$scratch/Vector/copy_ubuf_to_ubuf_1d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_int64_t > "$scratch/Vector/copy_ubuf_to_ubuf_1d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_1d_int8_t > "$scratch/Vector/copy_ubuf_to_ubuf_1d_int8_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_2d_bfloat16_t > "$scratch/Vector/copy_ubuf_to_ubuf_2d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_2d_float > "$scratch/Vector/copy_ubuf_to_ubuf_2d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_2d_half > "$scratch/Vector/copy_ubuf_to_ubuf_2d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_2d_int32_t > "$scratch/Vector/copy_ubuf_to_ubuf_2d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/copy_ubuf_to_ubuf_ptodsl.py" --emit-instantiation copy_ubuf_to_ubuf_2d_int8_t > "$scratch/Vector/copy_ubuf_to_ubuf_2d_int8_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/cumsum_2d_f32_dim0_ptodsl.py" --emit-instantiation cumsum_2d_f32_dim0 > "$scratch/Vector/cumsum_2d_f32_dim0.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/cumsum_ptodsl.py" --emit-instantiation cumsum_1d_float_dim0 > "$scratch/Vector/cumsum_1d_float_dim0.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/cumsum_ptodsl.py" --emit-instantiation cumsum_2d_float_dim0 > "$scratch/Vector/cumsum_2d_float_dim0.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/cumsum_ptodsl.py" --emit-instantiation cumsum_2d_float_dim0_comp > "$scratch/Vector/cumsum_2d_float_dim0_comp.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/cumsum_ptodsl.py" --emit-instantiation cumsum_2d_float_dim1 > "$scratch/Vector/cumsum_2d_float_dim1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/cumsum_ptodsl.py" --emit-instantiation cumsum_3d_float_dim1 > "$scratch/Vector/cumsum_3d_float_dim1.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/dma_i64_ptodsl.py" --emit-instantiation masked_store_ONEPT_B64_int64_t_rank0 > "$scratch/Vector/masked_store_ONEPT_B64_int64_t_rank0.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_bfloat16_t > "$scratch/Vector/load_gm_to_ubuf_1d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_float > "$scratch/Vector/load_gm_to_ubuf_1d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_half > "$scratch/Vector/load_gm_to_ubuf_1d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_int16_t > "$scratch/Vector/load_gm_to_ubuf_1d_int16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_int32_t > "$scratch/Vector/load_gm_to_ubuf_1d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_int64_t > "$scratch/Vector/load_gm_to_ubuf_1d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_1d_int8_t > "$scratch/Vector/load_gm_to_ubuf_1d_int8_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_bfloat16_t > "$scratch/Vector/load_gm_to_ubuf_2d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_float > "$scratch/Vector/load_gm_to_ubuf_2d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_half > "$scratch/Vector/load_gm_to_ubuf_2d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_int16_t > "$scratch/Vector/load_gm_to_ubuf_2d_int16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_int32_t > "$scratch/Vector/load_gm_to_ubuf_2d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_int64_t > "$scratch/Vector/load_gm_to_ubuf_2d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_2d_int8_t > "$scratch/Vector/load_gm_to_ubuf_2d_int8_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_3d_bfloat16_t > "$scratch/Vector/load_gm_to_ubuf_3d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_3d_half > "$scratch/Vector/load_gm_to_ubuf_3d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_3d_int32_t > "$scratch/Vector/load_gm_to_ubuf_3d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/load_gm_to_ub_ptodsl.py" --emit-instantiation load_gm_to_ubuf_3d_int64_t > "$scratch/Vector/load_gm_to_ubuf_3d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_bfloat16_t > "$scratch/Vector/store_ubuf_to_gm_1d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_float > "$scratch/Vector/store_ubuf_to_gm_1d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_half > "$scratch/Vector/store_ubuf_to_gm_1d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_int16_t > "$scratch/Vector/store_ubuf_to_gm_1d_int16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_int32_t > "$scratch/Vector/store_ubuf_to_gm_1d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_int64_t > "$scratch/Vector/store_ubuf_to_gm_1d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_1d_int8_t > "$scratch/Vector/store_ubuf_to_gm_1d_int8_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_bfloat16_t > "$scratch/Vector/store_ubuf_to_gm_2d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_float > "$scratch/Vector/store_ubuf_to_gm_2d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_half > "$scratch/Vector/store_ubuf_to_gm_2d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_int16_t > "$scratch/Vector/store_ubuf_to_gm_2d_int16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_int32_t > "$scratch/Vector/store_ubuf_to_gm_2d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_int64_t > "$scratch/Vector/store_ubuf_to_gm_2d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_2d_int8_t > "$scratch/Vector/store_ubuf_to_gm_2d_int8_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_3d_bfloat16_t > "$scratch/Vector/store_ubuf_to_gm_3d_bfloat16_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_3d_float > "$scratch/Vector/store_ubuf_to_gm_3d_float.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_3d_half > "$scratch/Vector/store_ubuf_to_gm_3d_half.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_3d_int32_t > "$scratch/Vector/store_ubuf_to_gm_3d_int32_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_3d_int64_t > "$scratch/Vector/store_ubuf_to_gm_3d_int64_t.mlir"
+PYTHONPATH="$pto_pythonpath" "$pto_python" "$regbase/Vector/store_ubuf_to_gm_ptodsl.py" --emit-instantiation store_ubuf_to_gm_3d_int8_t > "$scratch/Vector/store_ubuf_to_gm_3d_int8_t.mlir"
+
+# Check every emitted resource before copying
+test -s "$scratch/Cube/fixpipe_nz2dn_dual_float_to_float_4d_to_2d_ubuf.mlir" && "$opt" "$scratch/Cube/fixpipe_nz2dn_dual_float_to_float_4d_to_2d_ubuf.mlir" -o /dev/null
+test -s "$scratch/Cube/fixpipe_nz2nd_dual_float_to_float_4d_to_2d_ubuf.mlir" && "$opt" "$scratch/Cube/fixpipe_nz2nd_dual_float_to_float_4d_to_2d_ubuf.mlir" -o /dev/null
+test -s "$scratch/Cube/fixpipe_nz2nd_dual_int32_t_to_int32_t_4d_to_2d_ubuf.mlir" && "$opt" "$scratch/Cube/fixpipe_nz2nd_dual_int32_t_to_int32_t_4d_to_2d_ubuf.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_bf16_f32_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_bf16_f32_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_bf16_f32_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_bf16_f32_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_bf16_f32_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_bf16_f32_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_bf16_f32_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_bf16_f32_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f16_f32_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_f16_f32_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f16_f32_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_f16_f32_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f16_f32_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f16_f32_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f16_f32_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f16_f32_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_hf32_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_hf32_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_hf32_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_hf32_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_hf32_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_hf32_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_hf32_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_hf32_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_ieee_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_ieee_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_ieee_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_ieee_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_ieee_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_ieee_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f32_f32_ieee_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f32_f32_ieee_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e4m3_f32_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e4m3_f32_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e4m3_f32_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e4m3_f32_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e4m3_f32_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e4m3_f32_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e4m3_f32_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e4m3_f32_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e5m2_f32_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e5m2_f32_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e5m2_f32_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e5m2_f32_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e5m2_f32_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e5m2_f32_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_f8e5m2_f32_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_f8e5m2_f32_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_i8_i32_nn.mlir" && "$opt" "$scratch/Cube/mmadl1_i8_i32_nn.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_i8_i32_ta.mlir" && "$opt" "$scratch/Cube/mmadl1_i8_i32_ta.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_i8_i32_ta_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_i8_i32_ta_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/mmadl1_i8_i32_tb.mlir" && "$opt" "$scratch/Cube/mmadl1_i8_i32_tb.mlir" -o /dev/null
+test -s "$scratch/Cube/nd2nz_bf16_gm_l1.mlir" && "$opt" "$scratch/Cube/nd2nz_bf16_gm_l1.mlir" -o /dev/null
+test -s "$scratch/Cube/nd2nz_f16_gm_l1.mlir" && "$opt" "$scratch/Cube/nd2nz_f16_gm_l1.mlir" -o /dev/null
+test -s "$scratch/Cube/nd2nz_f32_gm_l1.mlir" && "$opt" "$scratch/Cube/nd2nz_f32_gm_l1.mlir" -o /dev/null
+test -s "$scratch/Cube/nd2nz_f8e4m3_gm_l1.mlir" && "$opt" "$scratch/Cube/nd2nz_f8e4m3_gm_l1.mlir" -o /dev/null
+test -s "$scratch/Cube/nd2nz_f8e5m2_gm_l1.mlir" && "$opt" "$scratch/Cube/nd2nz_f8e5m2_gm_l1.mlir" -o /dev/null
+test -s "$scratch/Cube/nd2nz_i8_gm_l1.mlir" && "$opt" "$scratch/Cube/nd2nz_i8_gm_l1.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_cbuf_2d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_cbuf_2d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_cbuf_2d_float.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_cbuf_2d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_cbuf_2d_float8_e4m3_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_cbuf_2d_float8_e4m3_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_cbuf_2d_float8_e5m2_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_cbuf_2d_float8_e5m2_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_cbuf_2d_half.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_cbuf_2d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_float.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_half.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_int16_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_int16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_int32_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_int64_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_1d_int8_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_1d_int8_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_2d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_2d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_2d_float.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_2d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_2d_half.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_2d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_2d_int32_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_2d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/copy_ubuf_to_ubuf_2d_int8_t.mlir" && "$opt" "$scratch/Vector/copy_ubuf_to_ubuf_2d_int8_t.mlir" -o /dev/null
+test -s "$scratch/Vector/cumsum_2d_f32_dim0.mlir" && "$opt" "$scratch/Vector/cumsum_2d_f32_dim0.mlir" -o /dev/null
+test -s "$scratch/Vector/cumsum_1d_float_dim0.mlir" && "$opt" "$scratch/Vector/cumsum_1d_float_dim0.mlir" -o /dev/null
+test -s "$scratch/Vector/cumsum_2d_float_dim0.mlir" && "$opt" "$scratch/Vector/cumsum_2d_float_dim0.mlir" -o /dev/null
+test -s "$scratch/Vector/cumsum_2d_float_dim0_comp.mlir" && "$opt" "$scratch/Vector/cumsum_2d_float_dim0_comp.mlir" -o /dev/null
+test -s "$scratch/Vector/cumsum_2d_float_dim1.mlir" && "$opt" "$scratch/Vector/cumsum_2d_float_dim1.mlir" -o /dev/null
+test -s "$scratch/Vector/cumsum_3d_float_dim1.mlir" && "$opt" "$scratch/Vector/cumsum_3d_float_dim1.mlir" -o /dev/null
+test -s "$scratch/Vector/masked_store_ONEPT_B64_int64_t_rank0.mlir" && "$opt" "$scratch/Vector/masked_store_ONEPT_B64_int64_t_rank0.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_float.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_half.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_int16_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_int16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_int32_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_int64_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_1d_int8_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_1d_int8_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_float.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_half.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_int16_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_int16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_int32_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_int64_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_2d_int8_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_2d_int8_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_3d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_3d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_3d_half.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_3d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_3d_int32_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_3d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/load_gm_to_ubuf_3d_int64_t.mlir" && "$opt" "$scratch/Vector/load_gm_to_ubuf_3d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_float.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_half.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_int16_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_int16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_int32_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_int64_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_1d_int8_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_1d_int8_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_float.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_half.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_int16_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_int16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_int32_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_int64_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_2d_int8_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_2d_int8_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_3d_bfloat16_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_3d_bfloat16_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_3d_float.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_3d_float.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_3d_half.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_3d_half.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_3d_int32_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_3d_int32_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_3d_int64_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_3d_int64_t.mlir" -o /dev/null
+test -s "$scratch/Vector/store_ubuf_to_gm_3d_int8_t.mlir" && "$opt" "$scratch/Vector/store_ubuf_to_gm_3d_int8_t.mlir" -o /dev/null
+
+# Review generated changes before copying. diff exit 1 means differences.
+diff -u "$regbase/Cube/PTODSL/instantiations/nd2nz_f16_gm_l1.mlir" "$scratch/Cube/nd2nz_f16_gm_l1.mlir"
+
+# Copy only after all checks succeed
+cp "$scratch"/Cube/*.mlir "$regbase/Cube/PTODSL/instantiations/"
+cp "$scratch"/Vector/*.mlir "$regbase/Vector/PTODSL/instantiations/"
+git diff --stat -- "$regbase"
+npuir_selected_build 8
+build-selected-template-commits/bin/llvm-lit -v bishengir/test/Conversion/HIVMTemplatesToPTO
+npuir_selected_install

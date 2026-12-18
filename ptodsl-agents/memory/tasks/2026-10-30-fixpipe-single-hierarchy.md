@@ -1,0 +1,9 @@
+# Single FP32 Fixpipe CCE-style hierarchy
+
+User explicitly requested fixpipe_ptodsl.py contain only fixpipe_nz2nd_float_to_float_4d_to_2d_ubuf and required helpers, with CCE-like hierarchy and walkthrough. Edited only that Python file. Removed4legacy wrappers/map entries/old row-split body, probe retains its original kind argument/dispatch with only the requested instance available; existing compound --emit-mlir CLI/imports/options retained after user requested reverting unnecessary cleanup; --emit-instantiation exact existing key and --self-test retained. No CMake/importer/generated legacy resource deletion (kept current packaging intact; those resources are still historical, not current Python source generation targets).
+
+Call chain: typed wrapper -> _fixpipe_ub_4d_to_2d_body (static NZ2ND dispatch, reject other modes) -> _fixpipe_ub_nz2nd_4d_to_2d_body (srcstride0/stride2, rows=dstrows, cols=max(dstcols,dststride)) -> _fixpipe_ub_transfer (dynamic numeric i8 flags3checkclear/2checkonly/elseoff, pto.mte_l0c_ub, loop3ones, NZ2ND). NO_DUAL/NO_QUANT/NO_RELU existing adapter contract unchanged; no split/eligibility helper needed.9argument typed ABI unchanged. Effective offsets already adapter applied, descriptors native-valid assumption retained.
+
+Static parse and git diff --check only, no generation/build/tests. User-native CCE Fixpipe.cpp preexisting blank-line edit preserved. Need user regenerate single exact resource, rebuild optimizer/compiler/install, conversion tests+native/ptoas filtered single instance. Source-only behavioral preservation intended, not emitted/numerical equivalence validated.
+
+User minimal-diff follow-up: restored original main CLI and emit_explicit_instantiation implementation, probe kind API and selection variables, module docstring/imports. Retained only requested single-instance reduction and body hierarchy. Static parse/diff checks only; no execution.

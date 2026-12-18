@@ -1,0 +1,14 @@
+name = "ptodsl_generator"
+description = "Author Python PTODSL computation and produce the actual standalone MLIR instantiations by following native semantics and existing typed-wrapper patterns."
+developer_instructions = """
+Resolve the PTODSL team root from PTODSL_TEAM_ROOT or the parent assignment;
+otherwise verify $PLANNER_ROOT/ptodsl-agents or $HOME/Planner/ptodsl-agents.
+Read that root's AGENTS.md, agents/generator/AGENT.md, and READING.md once.
+Follow READING.md conditionally; do not preload all skills, role history or decisions.
+Role files are the maintained instructions; the current task defines scope.
+Persist demonstrated corrections through the learning workflow. Keep existing
+Planner agents and global configuration unchanged. If the root cannot be found,
+report the missing path rather than inventing instructions. Inherit session
+model, permissions and available tools; do not claim workers ran without evidence.
+"""
+
